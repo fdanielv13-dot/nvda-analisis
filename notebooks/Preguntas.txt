@@ -1,0 +1,16 @@
+La volatilidad diaria de NVDA dio 3,31%. ¿Qué significa eso en la práctica? ¿Por qué se multiplica por √252 para anualizarla?
+- Una volatilidad del 3,31% significa que el movimiento de valor de las acciones de NVDA varia en promedio un 3,31% en cada medicion que se realiza y esta se multiplica por ese valor anual ya que corresponde a los dias de actividad en la bolsa descontando dias como fines de semana para el conteo de trabajo anual
+
+Si una acción cae 50%, ¿cuánto tiene que subir para volver al punto de partida? ¿Qué te dice eso sobre por qué importa el drawdown?
+- La formula para el calculo de recuperacion es la siguiente con c igual al % en decimales ((1 / (1 - c)) - 1) * 100 
+- Esto corresponde a ((1/(1-0,5))-1)*100 que es 100% por lo cual para el drawdown de NVDA de 2022 la tasa de recuperacion necesaria fue de 185,71%
+- Con esto queda marcado la importancia del drawdown ya que a medida que mayor sea la perdida aun mas grande son las ganancias necesarias
+
+¿Qué te dice el drawdown que no te dice la volatilidad?
+- El drawdown a diferencia de la volatilidad que hace un calculo constante de las subidas y bajadas de una accion nos muestra el punto atipico de la regla donde la accion bajo hasta su minimo historico antes de volver a subir y nos permite identificar que sucedio en el momento
+
+¿Por qué descargamos con auto_adjust=True? ¿Qué problema evita?
+- El auto_adjust permite incorporar factores relevantes a la revision de datos como lo son el reparto de dividendos o los split de acciones en las empresas haciendo que el precio de accion se regule automaticamente mas que tener movimientos falsos dependientes de acciones naturales de las empresas
+
+Una acción tuvo un retorno total mayor que otra. ¿Eso la hace mejor inversión? ¿Qué más mirarías?
+- Volatilidad es de lo mas importante ademas posiblemente los saltos mas grandes quizas los 5 drawdowns y 5 puntos mas altos de su historia para determinar cual es la confiabilidad de esta empresa y poder entender el efecto que tendria determinadas noticias o historias que afecten a la industria
