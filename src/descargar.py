@@ -1,8 +1,37 @@
+import sys
+from datetime import date, timedelta
+from pathlib import Path
+
+import pandas as pd
 import yfinance as yf
 
-tickers = ["NVDA", "SPY", "QQQ"]
-for t in tickers:
-    df = yf.download(t, start="2021-01-01", auto_adjust=True)
-    df.columns = df.columns.get_level_values(0)
-    df.to_csv(f"data/raw/{t.lower()}.csv")
-    print(t, len(df), df.index.max())
+TICKERS = ["NVDA", "SPY", "QQQ"]
+INICIO = "2021-01-01"
+DATA = Path("data/raw")
+completo = "--completo" in sys.argv
+hoy = date.today()
+
+for t in TICKERS:
+    ruta = DATA / f"{t.lower()}.csv"
+    if ruta.exists() and not completo:
+        previo = pd.read_csv(ruta, index_col="Date", parse_dates=True)
+        inicio = previo.index.max().date() + timedelta(days=1)
+    else:
+        previo = None
+        inicio = pd.Timestamp(INICIO).date()
+
+    if inicio >= hoy:
+        print(f"{t}: ya está al día ({inicio - timedelta(days=1)})")
+        continue
+
+    nuevo = yf.download(t, start=inicio, end=hoy, auto_adjust=True, progress=False)
+    if nuevo.empty:
+        print(f"{t}: sin datos nuevos (fin de semana o feriado)")
+        continue
+    nuevo.columns = nuevo.columns.get_level_values(0)
+    nuevo.index.name = "Date"
+
+    total = nuevo if previo is None else pd.concat([previo, nuevo])
+    total = total[~total.index.duplicated(keep="last")].sort_index()
+    total.to_csv(ruta)
+    print(f"{t}: +{len(nuevo)} filas, última fecha {total.index.max().date()}")
