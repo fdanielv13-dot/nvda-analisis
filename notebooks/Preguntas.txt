@@ -14,3 +14,7 @@ Si una acción cae 50%, ¿cuánto tiene que subir para volver al punto de partid
 
 Una acción tuvo un retorno total mayor que otra. ¿Eso la hace mejor inversión? ¿Qué más mirarías?
 - Volatilidad es de lo mas importante ademas posiblemente los saltos mas grandes quizas los 5 drawdowns y 5 puntos mas altos de su historia para determinar cual es la confiabilidad de esta empresa y poder entender el efecto que tendria determinadas noticias o historias que afecten a la industria
+
+Situacion NVDA
+ - El dia de ayer NVIDIA en especifico el CEO Jensen Huang tuvo que comparecer ante los diputados tanto del ala democrata como del ala republicana para responder respecto al envio de sus chips para China a lo que el CEO no pudo responder de forma certera por informacion importante sobre estos envios por lo que termino generando una problematica importante en la confianza que tenian sobre el CEO y la empresa en general, tanto asi que la siguiente sesion terminarian llamando a toda la mesa directiva de NVIDIA para dar respuestas respecto a lo que paso con los negocios con China
+- Ademas de esto una cosa immportante a tener en cuenta que todas las empresas de IA estan teniendo problemas a la hora de estar generando rentabilidad adecuada
