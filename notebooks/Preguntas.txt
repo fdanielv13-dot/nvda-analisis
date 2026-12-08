@@ -21,3 +21,7 @@ Situacion NVDA
 
 NVDA cae cuando termina cayendo el mercado?
 - Los resultados del analisis apuntan a que si cada vez que el mercado SPY cae se genera una caida del mercado de NVDA aunque la caida del mercado puede ser del rango de 1% a un 4% aunque no es relativo a proporciones entre NVDA y el SPY es decir que ambos indices son independientes principalmente por la cantidad total de empresas del SPY por ello una caida de 20% de NVDA puede estar con una caida del 0,6% en el SPY y una caida del y una caida del 9% de NVDA estar con una caida del 4% de SPY
+
+Ultima informacion de TSMC
+- En los ultimos dias las acciones de TSMC tambien se han visto afectadas aun con la informacion respecto al adelanto de uno de sus nuevos metodos de chip de 1nm, todo gracias a lo ocurrido con NVDIA y su revision de todos los envios de chips hacia Taiwan y la informacion de que muchos de sus chips han pasado de contrabando hacia China
+
