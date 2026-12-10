@@ -1,0 +1,5 @@
+ticker,nombre,tipo,sector,pais,moneda,en_portafolio
+NVDA,NVIDIA,accion,semiconductores,EEUU,USD,1
+SPY,SPDR S&P 500 ETF,etf,mercado amplio,EEUU,USD,1
+QQQ,Invesco QQQ,etf,tecnologia,EEUU,USD,1
+TSM,TSMC (ADR),accion,semiconductores,Taiwan,USD,0

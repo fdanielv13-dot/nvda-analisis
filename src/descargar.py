@@ -5,13 +5,14 @@ from pathlib import Path
 import pandas as pd
 import yfinance as yf
 
-TICKERS = ["NVDA", "SPY", "QQQ"]
 INICIO = "2021-01-01"
 DATA = Path("data/raw")
 completo = "--completo" in sys.argv
 hoy = date.today()
 
-for t in TICKERS:
+tickers = pd.read_csv("data/tickers.csv")["ticker"].str.strip().tolist()
+
+for t in tickers:
     ruta = DATA / f"{t.lower()}.csv"
     if ruta.exists() and not completo:
         previo = pd.read_csv(ruta, index_col="Date", parse_dates=True)
@@ -26,7 +27,7 @@ for t in TICKERS:
 
     nuevo = yf.download(t, start=inicio, end=hoy, auto_adjust=True, progress=False)
     if nuevo.empty:
-        print(f"{t}: sin datos nuevos (fin de semana o feriado)")
+        print(f"{t}: sin datos nuevos (o revisa que el ticker esté bien escrito)")
         continue
     nuevo.columns = nuevo.columns.get_level_values(0)
     nuevo.index.name = "Date"
